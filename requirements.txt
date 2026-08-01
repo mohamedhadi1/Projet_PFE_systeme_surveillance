@@ -1,0 +1,11 @@
+ultralytics
+opencv-python
+numpy
+streamlit
+pillow
+python-dotenv
+pandas
+mysql-connector-python
+bcrypt
+insightface
+streamlit-option-menu
