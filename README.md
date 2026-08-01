@@ -9,9 +9,3 @@
 ---
 
 
-## Technologies Utilisées (Pour l'instant)
-* **Frontend :** Python, Streamlit, Pandas, CSS
-* **Base de données :** MySQL, DBeaver / phpMyAdmin
-* **Versionnement :** Git & GitHub
-
-*(La suite du projet intégrera OpenCV et YOLO pour le module de vision par ordinateur).*
